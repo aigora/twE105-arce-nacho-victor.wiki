@@ -21,4 +21,5 @@ Las funciones utilizadas para realizar el filtro de búsqueda:
 
 ![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/PISCINA.png)
 
-   
+3.- GUÍA DE PROGRAMA
+El programa es muy intuitivo y sencillo. Partimos del menú principal del programa, donde podemos alquilar, ver el catálogo de apartamentos disponibles, ver las viviendas alquiladas
