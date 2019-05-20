@@ -31,4 +31,6 @@ El programa es muy intuitivo y sencillo. Partimos del menú principal del progra
 ![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/MENU.png)
 
 
-Si seleccionamos la opción A-ALQUILAR, saldrán por pantalla varios filtros de búsqueda como se ha visto en el apartado anterior. Una vez encontrada una casa al gusto del cliente, le da la opción de confirmar la reserva.
+Si seleccionamos la opción A-ALQUILAR, saldrán por pantalla varios filtros de búsqueda como se ha visto en el apartado anterior. Una vez encontrada una casa al gusto del cliente, le da la opción de cancelar la reserva:
+
+![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/RESERVA.png)
