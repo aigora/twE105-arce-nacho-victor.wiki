@@ -23,7 +23,7 @@ Las funciones utilizadas para realizar el filtro de búsqueda:
 
 ![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/PISCINA.png)
 
-3.- GUÍA DE PROGRAMA
+  3.- GUÍA DE PROGRAMA
 
 
 El programa es muy intuitivo y sencillo. Partimos del menú principal del programa, donde podemos alquilar, ver el catálogo de apartamentos disponibles, ver las viviendas alquiladas, o salir y cerrar el programa.
@@ -31,7 +31,7 @@ El programa es muy intuitivo y sencillo. Partimos del menú principal del progra
 ![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/MENU.png)
 
 
-Si seleccionamos la opción A-ALQUILAR, saldrán por pantalla varios filtros de búsqueda como se ha visto en el apartado anterior. Una vez encontrada una casa al gusto del cliente, le da la opción de cancelar la reserva:
+Si seleccionamos la opción A-ALQUILAR, saldrán por pantalla varios filtros de búsqueda como se ha visto en el apartado anterior. Una vez encontrada una casa al gusto del cliente, muestra el precio y le da la opción de cancelar la reserva:
 
 ![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/RESERVA.png)
 
@@ -41,4 +41,7 @@ Si seleccionamos la opción R- VER RESERVAS REALIZADAS DE APARTAMENTOS, el progr
 
 Por último si seleccionamos la opción S-SALIR, el programa se cerrará de manera automática.
 
+
+  4.- EXPLICACIÓN FUNCIONES
+  5.- EXPLICACIÓN FICHEROS
 
