@@ -48,5 +48,7 @@ Por último si seleccionamos la opción S-SALIR, el programa se cerrará de mane
 
 
   4.- EXPLICACIÓN FUNCIONES
+
+
   5.- EXPLICACIÓN FICHEROS
 
