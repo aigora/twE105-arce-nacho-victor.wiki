@@ -6,8 +6,9 @@ Dentro de los objetivos iniciales del programa nos propusimos incluir códigos d
 2. FUNCIONES IMPLEMENTADAS
 La mayor parte de las funciones implementadas en el programa son aquellas cuyo fin resulta realizar el filtro de búsqueda de apartamentos. Ayudándonos también de funciones para realizar el coste de alquiler:
 > float calcularPrecioFinalPorDia(struct Tprecios nuestrosPrecios, struct Tcaracteristica pisoSeleccionado, int temporada);>  
+
 O para leer el contenido de los ficheros:
-'void mostrarApartamentoEnFichero(struct Tcaracteristica *pisosDisponibles, int indice, char ciudades[NUMCIUDADES][15]);'
+> void mostrarApartamentoEnFichero(struct Tcaracteristica *pisosDisponibles, int indice, char ciudades[NUMCIUDADES][15]);> 
 
 Las funciones utilizadas para realizar el filtro de búsqueda:
 - Elegir la temporada:
