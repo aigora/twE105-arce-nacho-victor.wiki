@@ -41,6 +41,9 @@ Si seleccionamos la opción V-VER CATÁLOGO DE APARTAMENTOS el programa muestra 
 
 Si seleccionamos la opción R- VER RESERVAS REALIZADAS DE APARTAMENTOS, el programa pedirá el nombre de usuario y la contraseña, y si se introducen de manera correcta en menos de 4 intentos el programa mostrará por pantalla las reservas realizadas, en caso contrario el programa vuelve al menú principal.
 
+![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/RESERVAS%20USUARIO.png)
+
+
 Por último si seleccionamos la opción S-SALIR, el programa se cerrará de manera automática.
 
 
