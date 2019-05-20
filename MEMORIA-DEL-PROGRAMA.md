@@ -11,7 +11,7 @@ O para leer el contenido de los ficheros:
 
 Las funciones utilizadas para realizar el filtro de búsqueda:
 - Elegir la temporada:
-https://github.com/aigora/twE105-arce-nacho-victor/blob/master/temporada.png
+![](https://github.com/aigora/twE105-arce-nacho-victor/blob/master/temporada.png)
 
 
    
