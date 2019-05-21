@@ -49,6 +49,56 @@ Por último si seleccionamos la opción S-SALIR, el programa se cerrará de mane
 
   4.- EXPLICACIÓN FUNCIONES
 
+Se han usado una gran variedad de funciones para tener ordenado correctamente el programa y así tener una facilidad en la lectura.Las funciones se han utilizado para descomponer el programa mas fácilmente y poder trabajar cada uno con ellas y subirlas poco a poco.
+
+Se han estructurado para ir obteniendo el filtro de búsqueda del usuario y por si hay alguna modificación, ir directamente a ellas y no en el desarrollo del programa como tal.
+
+Las funciones se podrían dividir para la selección de filtros:
+
+void SeleccionaTemporada(struct Tfiltros *FitrosDelUsuario);
+
+int SeleccionaTipoDeCasa(struct Tfiltros *FitrosDelUsuario);
+
+int SeleccionaPiscina(struct Tfiltros *FiltrosDelUsuario);
+
+int SeleccionaWifi(struct Tfiltros *FiltrosDelUsuario);
+
+int SeleccionaUbicacion(struct Tfiltros *FiltrosDelUsuario);
+
+int SeleccionaNumeroDeHabitaciones(struct Tfiltros *FiltrosDelUsuario);
+
+int SeleccionaValoracion(struct Tfiltros *FiltrosDelUsuario);
+
+También para mostrarlo luego por pantalla:
+
+void mostrarApartamento(struct Tcaracteristica *pisosDisponibles, int indice, char ciudades[NUMCIUDADES][15]);
+
+Queríamos destacar la función existeUsuario:
+
+int existeUsuario(struct Tusuario usuarioValido, char username[], char password[]);
+
+Esta función esta basada en la estructura Tusuario que sirve para hacer la reserva introduciendo un usuario y una contraseña ya definidas. el usuario y la contraseña son "admin" y "1234" respectivamente, basadas en la estructura anteriormente citada.
+
+Algunas funciones tienen ficheros para poder escribir los datos de los filtros en un bloc de notas y así tenerlo todo ordenado. estas son las ultimas que se han implementado ya que es el retoque para que el programa quede perfectamente terminado.
+
+
 
   5.- EXPLICACIÓN FICHEROS
 
+Los ficheros del programa los hemos metido en dos funciones para poder leer luego los filtros desde un archivo de escritura. las funciones con ficheros que hemos usado son:
+
+void mostrarApartamentoEnFichero(struct Tcaracteristica *pisosDisponibles, int indice, char ciudades[NUMCIUDADES][15]);
+
+void leerApartamentoDelFichero();
+
+En ellas hemos creado un archivo de tipo file con el nombre y su puntero. usando la función fopen y comparándola en un if, se podía saber si el fichero se había abierto correctamente si cumplía o no cumplía la condición. 
+	
+        if (f == NULL) {
+		printf("\n\nNo hay apartamentos alquilados por clientes\n\n\n\n");
+		system("pause");
+	}
+
+
+A partir de ahí se imprimen los datos directamente en el archivo con la función fprintf y se recorrel archivo entero buscando el final con la función feof.
+
+Para terminar, se utiliza la función fclose y asi cerrar el fichero definitivamente.
